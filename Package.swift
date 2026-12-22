@@ -9,7 +9,7 @@ let package = Package(
     ],
     dependencies: [
         .package(name: "catalyst-swift", path: "catalyst-lib"),
-        .package(url: "https://github.com/TelemetryDeck/SwiftSDK", from: "2.14.3"),
+        .package(url: "https://github.com/TelemetryDeck/SwiftSDK", from: "3.0.2"),
     ],
     targets: [
         .executableTarget(
